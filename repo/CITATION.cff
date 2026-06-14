@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use FinCausal, please cite this software."
+title: "FinCausal: Finance Decision Intelligence Tools"
+version: "0.4.1"
+date-released: "2026-06-13"
+authors:
+  - family-names: "Bhagat"
+    given-names: "Swapnil"
+repository-code: "https://github.com/Linpaws7/Fincausal"
+url: "https://github.com/Linpaws7/Fincausal"
+license: "MIT"
+keywords:
+  - finance
+  - credit-risk
+  - model-risk
+  - cost-sensitive-learning
+  - calibration
+  - monitoring
+  - Python

@@ -1,0 +1,32 @@
+FinCausal v0.4.1 complete release bundle
+
+Contents:
+- repo/: GitHub-ready repository contents.
+- repo/src/fincausal/: installable Python package source.
+- repo/notebooks/credit_risk_model_risk_pack_demo.ipynb: notebook-aligned demo workflow.
+- repo/examples/: working quickstart and model-risk-pack generator.
+- repo/tests/: pytest tests for notebook-aligned API/workflow, examples, and rolling-period backtesting.
+  - test_examples.py
+  - test_notebook_api.py
+  - test_notebook_workflow.py
+  - test_rolling_backtest.py
+- repo/dist/fincausal-0.4.1-py3-none-any.whl: built wheel.
+- repo/dist/fincausal-0.4.1.tar.gz: source distribution.
+- repo/fincausal_credit_risk_model_risk_pack.xlsx: generated Excel model-risk pack.
+- release_assets/: separate copies of wheel, source distribution, and Excel pack for GitHub Releases or sharing.
+
+Verification performed:
+- PYTHONPATH=src python -m pytest -q -> 6 passed
+- PYTHONPATH=src python examples/quickstart.py -> optimized threshold 0.22, cost savings 123500.0, savings percent 48.34
+- PYTHONPATH=src python examples/generate_model_risk_pack.py -> Excel pack generated with 12 sheets
+- python -m build --outdir dist -> built wheel and source distribution
+- installed wheel check -> fincausal.__version__ == 0.4.1; make_credit_risk_data returns (2000, 6)
+
+Dependency cleanup:
+- requirements-examples.txt keeps only openpyxl because the examples generate Excel output and do not import matplotlib.
+
+GitHub use:
+Extract this ZIP. Upload/commit the contents of repo/ to GitHub. Do not upload this whole ZIP as one file into the repository.
+
+Release use:
+Attach files in release_assets/ to the GitHub v0.4.1 release.
